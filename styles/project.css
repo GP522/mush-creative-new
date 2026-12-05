@@ -713,9 +713,8 @@ height:auto;
    color: #000;
 font-family: 'Degular';
 font-size: 30px;
-font-style: normal;
 font-weight: 600;
-line-height: 12.133px;
+line-height: normal;
 letter-spacing: -0.6px;
     margin: 0px 0px 5px 0px;
 }
@@ -729,6 +728,21 @@ line-height: 24px; margin:0px;
 letter-spacing: -0.48px;
 }
 
+
+
+
+.clarityproduct{background: #1C1C1C; padding: 50px; color:#fff;}
+.clarityproduct .design-row{border-bottom:0px;}
+
+.clarityproduct .contentfrom p{color:#fff;}
+.clarityproduct .contentfrom h3{color:#fff;}
+
+
+.rustomjeeflex img{object-fit: contain; width: 100%; height: auto;}
+article.no-detail .product-details.Ourrole {
+    padding: 50px 10px;
+    justify-content: flex-start;
+}
 
 
 
